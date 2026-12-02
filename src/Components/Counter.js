@@ -5,12 +5,14 @@ const Counter = () => {
     const [count, setcount] = useState(0);
   return (
     <View>
-      <Text style={{color:"red"}}>Counter{count}</Text>
-      <Button title='count' onPress={()=>setcount(count+1)}/>
+      <Text style={{color:"red"}}>Counter:- {count}</Text>
+      <Button color={"green"} title='count' onPress={()=>setcount(count+1)}/>
     </View>
   )
 }
 
 export default Counter
 
-const styles = StyleSheet.create({})
+const styles = StyleSheet.create({
+ 
+})

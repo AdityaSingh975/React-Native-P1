@@ -1,6 +1,7 @@
 import { StyleSheet, Text, View } from 'react-native'
 import React from 'react'
 import Counter from "./src/Components/Counter.js"
+import Inputetest from "./src/Components/Inputtext.js"
 const App = () => {
 
   const UserDetails = {
@@ -17,6 +18,7 @@ const App = () => {
       {/* <Data UserDetails={UserDetails}/> */}
       <Data Vitamiens={Vitamiens}/>
       <Counter/>
+      <Inputetest/>
     </View>
   )
 }
