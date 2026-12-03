@@ -2,6 +2,7 @@ import { StyleSheet, Text, View } from 'react-native'
 import React from 'react'
 import Counter from "./src/Components/Counter.js"
 import Inputetest from "./src/Components/Inputtext.js"
+import Flatlistdata from "./src/Components/Flatlistdata.js"
 const App = () => {
 
   const UserDetails = {
@@ -19,6 +20,7 @@ const App = () => {
       <Data Vitamiens={Vitamiens}/>
       <Counter/>
       <Inputetest/>
+      <Flatlistdata/>
     </View>
   )
 }
