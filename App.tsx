@@ -4,6 +4,7 @@ import Counter from "./src/Components/Counter.js"
 import Inputetest from "./src/Components/Inputtext.js"
 import Flatlistdata from "./src/Components/Flatlistdata.js"
 import Sectionlistdata from "./src/Components/Sectionlistdata.js"
+import Staticgrid from "./src/Components/Staticgrid.js"
 import Dynamicgrid from "./src/Components/Dynamicgrid.js"
 const App = () => {
 
@@ -23,7 +24,8 @@ const App = () => {
       <Data Vitamiens={Vitamiens}/>
       <Counter/>
       <Inputetest/>
-      <Flatlistdata/>
+      {/* <Flatlistdata/> */}
+      <Staticgrid/>
       <Dynamicgrid/>
       <Sectionlistdata/>
       
