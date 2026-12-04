@@ -1,0 +1,147 @@
+[
+  {
+    "title": "A",
+    "data": [
+      {
+        "id": "1",
+        "name": "Aditya",
+        "email": "aditya@gmail.com",
+        "address": "Delhi"
+      },
+      {
+        "id": "2",
+        "name": "Aman",
+        "email": "aman@gmail.com",
+        "address": "Mumbai"
+      },
+      {
+        "id": "3",
+        "name": "Ankit",
+        "email": "ankit@gmail.com",
+        "address": "Jaipur"
+      },
+      {
+        "id": "4",
+        "name": "Aryan",
+        "email": "aryan@gmail.com",
+        "address": "Lucknow"
+      }
+    ]
+  },
+  {
+    "title": "B",
+    "data": [
+      {
+        "id": "5",
+        "name": "Bharat",
+        "email": "bharat@gmail.com",
+        "address": "Agra"
+      },
+      {
+        "id": "6",
+        "name": "Bhavesh",
+        "email": "bhavesh@gmail.com",
+        "address": "Pune"
+      },
+      {
+        "id": "7",
+        "name": "Bobby",
+        "email": "bobby@gmail.com",
+        "address": "Noida"
+      },
+      {
+        "id": "8",
+        "name": "Bunty",
+        "email": "bunty@gmail.com",
+        "address": "Kanpur"
+      }
+    ]
+  },
+  {
+    "title": "C",
+    "data": [
+      {
+        "id": "9",
+        "name": "Chetan",
+        "email": "chetan@gmail.com",
+        "address": "Bhopal"
+      },
+      {
+        "id": "10",
+        "name": "Chirag",
+        "email": "chirag@gmail.com",
+        "address": "Indore"
+      },
+      {
+        "id": "11",
+        "name": "Chandan",
+        "email": "chandan@gmail.com",
+        "address": "Patna"
+      },
+      {
+        "id": "12",
+        "name": "Chirayu",
+        "email": "chirayu@gmail.com",
+        "address": "Surat"
+      }
+    ]
+  },
+  {
+    "title": "D",
+    "data": [
+      {
+        "id": "13",
+        "name": "Deepak",
+        "email": "deepak@gmail.com",
+        "address": "Delhi"
+      },
+      {
+        "id": "14",
+        "name": "Dinesh",
+        "email": "dinesh@gmail.com",
+        "address": "Mumbai"
+      },
+      {
+        "id": "15",
+        "name": "Divya",
+        "email": "divya@gmail.com",
+        "address": "Agra"
+      },
+      {
+        "id": "16",
+        "name": "Dhruv",
+        "email": "dhruv@gmail.com",
+        "address": "Jaipur"
+      }
+    ]
+  },
+  {
+    "title": "E",
+    "data": [
+      {
+        "id": "17",
+        "name": "Esha",
+        "email": "esha@gmail.com",
+        "address": "Pune"
+      },
+      {
+        "id": "18",
+        "name": "Ekansh",
+        "email": "ekansh@gmail.com",
+        "address": "Noida"
+      },
+      {
+        "id": "19",
+        "name": "Eshan",
+        "email": "eshan@gmail.com",
+        "address": "Lucknow"
+      },
+      {
+        "id": "20",
+        "name": "Ekta",
+        "email": "ekta@gmail.com",
+        "address": "Kanpur"
+      }
+    ]
+  }
+]
