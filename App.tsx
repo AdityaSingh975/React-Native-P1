@@ -3,6 +3,7 @@ import React from 'react'
 import Counter from "./src/Components/Counter.js"
 import Inputetest from "./src/Components/Inputtext.js"
 import Flatlistdata from "./src/Components/Flatlistdata.js"
+import Sectionlistdata from "./src/Components/Sectionlistdata.js"
 const App = () => {
 
   const UserDetails = {
@@ -21,6 +22,7 @@ const App = () => {
       <Counter/>
       <Inputetest/>
       <Flatlistdata/>
+      <Sectionlistdata/>
     </View>
   )
 }
