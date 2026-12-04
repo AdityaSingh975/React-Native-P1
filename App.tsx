@@ -6,6 +6,7 @@ import Flatlistdata from "./src/Components/Flatlistdata.js"
 import Sectionlistdata from "./src/Components/Sectionlistdata.js"
 import Staticgrid from "./src/Components/Staticgrid.js"
 import Dynamicgrid from "./src/Components/Dynamicgrid.js"
+import Flatlistwithprops from "./src/Components/flatlistwithprops.js"
 const App = () => {
 
   const UserDetails = {
@@ -27,6 +28,7 @@ const App = () => {
       {/* <Flatlistdata/> */}
       <Staticgrid/>
       <Dynamicgrid/>
+      <Flatlistwithprops/>
       <Sectionlistdata/>
       
     </View>
