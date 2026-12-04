@@ -185,10 +185,13 @@ export default Flatlistdata
 
 const styles = StyleSheet.create({
    container: {
+    // flex:1,
+    height:300,
     backgroundColor: '#f5f5f5',
     // alignItems:"center",
     marginRight:20,
     marginBottom:50
+    
   },
 
   heading: {

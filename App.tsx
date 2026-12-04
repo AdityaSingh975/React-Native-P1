@@ -1,9 +1,10 @@
-import { StyleSheet, Text, View } from 'react-native'
+import { ScrollView, StyleSheet, Text, View } from 'react-native'
 import React from 'react'
 import Counter from "./src/Components/Counter.js"
 import Inputetest from "./src/Components/Inputtext.js"
 import Flatlistdata from "./src/Components/Flatlistdata.js"
 import Sectionlistdata from "./src/Components/Sectionlistdata.js"
+import Dynamicgrid from "./src/Components/Dynamicgrid.js"
 const App = () => {
 
   const UserDetails = {
@@ -14,6 +15,7 @@ const App = () => {
 
   const Vitamiens = ["apple", "bnana", "mango"]
   return (
+    <ScrollView>
     <View style={{marginLeft:40, marginTop:20}}>
       <Text>App</Text>
 
@@ -22,8 +24,11 @@ const App = () => {
       <Counter/>
       <Inputetest/>
       <Flatlistdata/>
+      <Dynamicgrid/>
       <Sectionlistdata/>
+      
     </View>
+    </ScrollView>
   )
 }
 

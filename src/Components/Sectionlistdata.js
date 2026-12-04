@@ -4,7 +4,7 @@ import React from 'react'
 const Sectionlistdata = () => {
   return (
     <View>
-      <Text>Sectionlistdata</Text>
+      <Text>Sectionlistdataz</Text>
     </View>
   )
 }
